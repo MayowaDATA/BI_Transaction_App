@@ -1,0 +1,9 @@
+numpy
+pandas
+ipykernel
+sqlalchemy
+mysql-connector-python
+python-dotenv
+plotly
+nbformat
+streamlit
