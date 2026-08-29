@@ -17,6 +17,28 @@ The primary objective of this project is to give stakeholders, operations teams,
 
 ---
 
+## 📊 Dashboard Visualizations & Analytics
+
+### 1. Executive Overview & Real-Time KPIs
+Real-time tracking of total transaction volumes, gross financial throughput, success/failure rates, and network processing latency.
+![Executive Overview](images/dashboard_overview.png)
+
+### 2. Transaction Status & Volume Distribution
+Visual breakdown of completed vs. failed transactions alongside comparative volume across Deposit, Transfer, and Withdrawal streams.
+| Status Distribution | Type Distribution |
+| :---: | :---: |
+| ![Status Distribution](images/status_distribution.png) | ![Type Distribution](images/type_distribution.png) |
+
+### 3. Daily Transaction Trends
+Time-series volume monitoring across all active processing windows.
+![Daily Transaction Trend](images/daily_trend.png)
+
+### 4. Interactive Transaction Audit Table
+Searchable data grid enabling lookup by Transaction ID, sender/receiver accounts, timestamps, and settlement status.
+![Transaction Data Table](images/data_table.png)
+
+---
+
 ## Tools & Technologies
 - **Language:** Python
 - **Database & Querying:** SQL / MySQL
