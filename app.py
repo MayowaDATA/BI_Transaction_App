@@ -111,4 +111,3 @@ else:
         use_container_width=True,  # Stretches table to fit the full width nicely
         hide_index=True            # Hides the 0, 1, 2 index numbers
     )
-
