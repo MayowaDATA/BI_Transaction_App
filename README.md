@@ -3,7 +3,7 @@
 ## Project Overview
 The **Transaction Analytics Dashboard** is an end-to-end Business Intelligence (BI) application built with Python, SQL, Plotly, and Streamlit. 
 
-The application extracts clean transaction records from a relational database, performs real-time data transformations, computes essential operational key performance indicators (KPIs), and visualizes trends through an interactive, executive-grade web dashboard[cite: 1, 2].
+The application extracts clean transaction records from a relational database, performs real-time data transformations, computes essential operational key performance indicators (KPIs), and visualizes trends through an interactive, executive-grade web dashboard.
 
 ---
 
@@ -44,29 +44,29 @@ Searchable data grid enabling lookup by Transaction ID, sender/receiver accounts
 - **Database & Querying:** SQL / MySQL
 - **Data Manipulation:** Pandas
 - **Data Visualization:** Plotly
-- **Web App Framework:** Streamlit[cite: 1]
-- **Version Control:** Git & GitHub[cite: 1]
+- **Web App Framework:** Streamlit
+- **Version Control:** Git & GitHub
 
 ---
 
 ## Project Features
 
 ### 1. Data Engineering & Transformation
-- Automated data extraction pipeline connected to the backend database[cite: 1].
-- Data cleaning and type validation for date formats and categorical fields[cite: 1, 2].
+- Automated data extraction pipeline connected to the backend database.
+- Data cleaning and type validation for date formats and categorical fields.
 
 ### 2. KPI Monitoring Cards
-- **Total Transactions & Volume:** Aggregate transaction counts and dollar volume[cite: 1, 2].
-- **Gateway Reliability:** Real-time counts of successful vs. failed payments and failure percentages[cite: 1, 2].
-- **Latency Tracking:** Real-time average latency in milliseconds (ms)[cite: 1, 2].
+- **Total Transactions & Volume:** Aggregate transaction counts and dollar volume.
+- **Gateway Reliability:** Real-time counts of successful vs. failed payments and failure percentages.
+- **Latency Tracking:** Real-time average latency in milliseconds (ms).
 
 ### 3. Interactive Analytics & Dashboarding
-- **Dynamic Sidebar Filters:** Slice and drill down by custom start/end date ranges and transaction types[cite: 1, 2].
+- **Dynamic Sidebar Filters:** Slice and drill down by custom start/end date ranges and transaction types.
 - **Interactive Visualizations:**
-  - *Transaction Status Distribution* (Donut/Pie analysis)[cite: 2].
-  - *Transaction Type Breakdown* (Distribution charts)[cite: 2].
-  - *Daily Volume & Revenue Trends* (Interactive time-series line chart)[cite: 1, 2].
-- **Searchable Audit Table:** Containerized search bar enabling instant keyword and Transaction ID matching with clean table formatting[cite: 1, 2].
+  - *Transaction Status Distribution* (Donut/Pie analysis).
+  - *Transaction Type Breakdown* (Distribution charts).
+  - *Daily Volume & Revenue Trends* (Interactive time-series line chart).
+- **Searchable Audit Table:** Containerized search bar enabling instant keyword and Transaction ID matching with clean table formatting.
 
 ---
 
